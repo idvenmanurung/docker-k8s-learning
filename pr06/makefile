@@ -1,6 +1,6 @@
 REGISTRY = localhost:5000
 IMAGE    = $(REGISTRY)/learning-app
-TAG      = v1
+TAG = $(shell git rev-parse --short HEAD)
 
 build:
 	docker build -t $(IMAGE):$(TAG) -t $(IMAGE):latest .
