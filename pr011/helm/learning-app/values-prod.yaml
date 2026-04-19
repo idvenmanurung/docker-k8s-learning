@@ -1,0 +1,4 @@
+replicaCount: 3
+image:
+  repository: learning-app
+  tag: prod
